@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Leaders>
+	</Leaders>
+	<LeaderItems>
+
+	</LeaderItems>
+	<LeaderTags>
+
+	</LeaderTags>
+	<LeaderQuotes>
+
+	</LeaderQuotes>
+	<LeaderCivilizationBias>
+
+	</LeaderCivilizationBias>
+	<Civilizations>
+		<Row Domain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_MYCENAE_JEC" CivilizationName="LOC_CIVILIZATION_MYCENAE_JEC_NAME" CivilizationFullName="LOC_CIVILIZATION_MYCENAE_JEC_FULLNAME" CivilizationDescription="LOC_CIVILIZATION_MYCENAE_JEC_DESCRIPTION" CivilizationIcon="civ_sym_MYCENAE_jec.png"/>
+	</Civilizations>
+	<CivilizationItems>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_MYCENAE_JEC" Type="TRAIT_MYCENAE_JEC_ABILITY" Kind="KIND_TRAIT" Name="LOC_TRAIT_MYCENAE_JEC_ABILITY_NAME" Description="LOC_TRAIT_MYCENAE_JEC_ABILITY_DESCRIPTION"/>
+		
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_MYCENAE_JEC" Type="BUILDING_MAGARON_JEC" Kind="KIND_BUILDING" Name="LOC_BUILDING_MAGARON_JEC_NAME" Description="LOC_BUILDING_MAGARON_JEC_DESCRIPTION" Icon="ICON_BUILDING_MAGARON_JEC"/>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_MYCENAE_JEC" Type="BUILDING_CYCLOPEAN_WALL_JEC" Kind="KIND_BUILDING" Name="LOC_BUILDING_CYCLOPEAN_WALL_JEC_NAME" Description="LOC_BUILDING_CYCLOPEAN_WALL_JEC_DESCRIPTION" Icon="ICON_BUILDING_CYCLOPEAN_WALL_JEC"/>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_MYCENAE_JEC" Type="QUARTER_WANAX_JEC" Kind="KIND_QUARTER" Name="LOC_QUARTER_WANAX_JEC_NAME" Description="LOC_QUARTER_WANAX_JEC_DESCRIPTION" Icon="city_uniquequarter"/>
+
+	</CivilizationItems>
+	<CivilizationTags>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_MYCENAE_JEC" TagType="TAG_TRAIT_CULTURAL"/>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_MYCENAE_JEC" TagType="TAG_TRAIT_POLITICAL"/>
+	</CivilizationTags>
+	<LeaderCivilizationBias>
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_MYCENAE_JEC" LeaderDomain="StandardLeaders" LeaderType="LEADER_ASHOKA" Bias="2" ReasonType="LOC_UNLOCK_PLAY_AS_ASHOKA_MYCENAE_TOOLTIP" ChoiceType="LOC_CREATE_GAME_GEOGRAPHIC_CHOICE" />
+		<Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_MYCENAE_JEC" LeaderDomain="StandardLeaders" LeaderType="LEADER_TRUNG_TRAC" Bias="2" ReasonType="LOC_UNLOCK_PLAY_AS_TRUNG_TRAC_MYCENAE_TOOLTIP" ChoiceType="LOC_CREATE_GAME_GEOGRAPHIC_CHOICE" />
+
+	</LeaderCivilizationBias>
+	<CivilizationUnlocks>
+		
+	</CivilizationUnlocks>
+	<LeaderUnlocks>
+
+	</LeaderUnlocks>
+	<Mementos>
+
+	</Mementos>
+</Database>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<!-- Larabanga Mosque: Has a Great Work slot and generates a free Codex. Additional Happiness for each Great Work in this Settlement. -->
+	<Types>
+		<Row Type="WONDER_LION_GATE" Kind="KIND_CONSTRUCTIBLE"/>
+    </Types>
+	<!-- Wonders -->
+	<TypeQuotes>
+		<Row Type="WONDER_LION_GATE" Quote="LOC_QUOTE_WONDER_LION_GATE" QuoteAuthor="LOC_QUOTE_AUTHOR_WONDER_LION_GATE" QuoteAudio="VO_Quote_LION_GATE"/>
+    </TypeQuotes>
+	<Constructibles>
+		<Row ConstructibleType="WONDER_LION_GATE" Name="LOC_WONDER_LION_GATE_NAME" Description="LOC_WONDER_LION_GATE_DESCRIPTION" Tooltip="LOC_WONDER_LION_GATE_TOOLTIP" ConstructibleClass="WONDER" Cost="275" Population="0" ImmuneDamage="true" Age="AGE_ANTIQUITY"  RequiresUnlock="true" />
+    </Constructibles>
+    <Wonders>
+		<Row ConstructibleType="WONDER_LION_GATE" MaxWorldInstances="1"  />    
+	</Wonders>
+	<Constructible_ValidDistricts>
+		<Row ConstructibleType="WONDER_LION_GATE" DistrictType="DISTRICT_WONDER"/>
+    </Constructible_ValidDistricts>
+	<Constructible_ValidBiomes>
+		<!-- Civ Unique Improvements -->
+		<Row ConstructibleType="WONDER_LION_GATE" BiomeType="BIOME_DESERT"/>
+	</Constructible_ValidBiomes>
+	<Constructible_YieldChanges>
+		<Row ConstructibleType="WONDER_LION_GATE" YieldType="YIELD_HAPPINESS" YieldChange="3"/>
+    </Constructible_YieldChanges>
+	<ConstructibleModifiers>
+		<Row ConstructibleType="WONDER_LION_GATE" ModifierId="MOD_LION_GATE_FREE_CODEX"/>
+		<Row ConstructibleType="WONDER_LION_GATE" ModifierId="LION_GATE_MOD_GREAT_WORK_HAPPINESS"/>
+	</ConstructibleModifiers>
+    <Constructible_Advisories>
+		<Row ConstructibleType="WONDER_LION_GATE" AdvisoryClassType="ADVISORY_CLASS_MILITARY"/>
+    </Constructible_Advisories>
+
+</Database>

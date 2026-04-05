@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LoadingInfo_Ages>
+
+	</LoadingInfo_Ages>
+	<LoadingInfo_Civilizations>
+		<Row CivilizationType="CIVILIZATION_MYCENAE_JEC" CivilizationText="LOC_LOADING_CIV_INTRO_TEXT_MYCENAE" Audio="VO_Loading_MYCENAE" Subtitle="LOC_LOADING_INTRO_MYCENAE" BackgroundImageHigh="fs://game/goggles_civ_MYCENAE/icons/lsbg_MYCENAE_1080" BackgroundImageLow="fs://game/goggles_civ_MYCENAE/icons/lsbg_MYCENAE_720" ForegroundImage="fs://game/goggles_civ_MYCENAE/civ_line_MYCENAE.png" Tip="LOC_LOADING_CIV_TIPS_TEXT_MYCENAE" />
+	</LoadingInfo_Civilizations>
+
+</Database>

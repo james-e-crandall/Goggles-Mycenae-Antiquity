@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_CIVILIZATION_MYCENAE_JEC_NAME">
+			<Text>Mycenae</Text>
+		</Row>
+
+		<Row Tag="LOC_CIVILIZATION_MYCENAE_JEC_FULLNAME">
+			<Text>Mycenae City-States</Text>
+		</Row>
+
+		<Row Tag="LOC_MOD_CODE_OF_LAWS_REVEAL_CIV_CULTURE_TREE_MYCENAE_DESCRIPTION">
+			<Text>Mycenae Antiquity Age Civilization</Text>
+		</Row>
+
+		<!--Civilization Adjectives-->
+		<Row Tag="LOC_CIVILIZATION_MYCENAE_JEC_ADJECTIVE">
+			<Text>Mycenae</Text>
+			<Gender>Masculine:an</Gender>
+		</Row>
+
+		<!-- Ability-->
+		<Row Tag="LOC_TRAIT_MYCENAE_JEC_ABILITY_NAME">
+			<Text> Palace Economy​</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_MYCENAE_JEC_DESCRIPTION">
+			<Text>+100% [icon:YIELD_GOLD] Gold towards converting a [icon:YIELD_TOWNS] [TIP:LOC_PEDIA_CONCEPTS_TOWN_TOOLTIP]Town[/TIP] adjacent to a Navigable River to a [icon:YIELD_CITIES] [TIP:LOC_PEDIA_CONCEPTS_CITIES_TOOLTIP]City[/TIP].</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_MYCENAE_JEC_ABILITY_DESCRIPTION">
+
+			<Text>[LIST][LI]+25%[icon:YIELD_GOLD]: Gold in Cities.[LI]-75%[icon:YIELD_FOOD]: Food and [icon:YIELD_GOLD]: Gold on specialized Towns.[LI][LI][B]+30% [icon:YIELD_PRODUCTION] Production [/B]towards constructing the [B]Lion Gate[/B].[/LIST]</Text>
+		</Row>
+
+	</EnglishText>
+</Database>

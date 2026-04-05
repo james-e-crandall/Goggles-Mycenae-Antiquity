@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Database>
+    <IconDefinitions>
+        <!-- Civ Symbol-->
+        <Row>
+            <ID>CIVILIZATION_MYCENAE_JEC</ID>
+            <Path>fs://game/goggles_civ_mycenae/icons/civ_sym_mycenae_jec</Path>
+            <Context>DEFAULT</Context>
+        </Row>
+		<Row>
+			<ID>ICON_CIVILIZATION_MYCENAE_JEC</ID>
+            <Path>fs://game/goggles_civ_mycenae/icons/civ_sym_mycenae_jec</Path>
+		</Row>
+        <!-- Loadscreen -->
+		<Row>
+			<ID>CIVILIZATION_MYCENAE_JEC</ID>
+			<Context>BACKGROUND</Context>
+			<Path>fs://game/goggles_civ_mycenae/icons/lsbg_mycenae_1080</Path>
+			<IconSize>1080</IconSize>
+		</Row>
+		<Row>
+			<ID>CIVILIZATION_MYCENAE_JEC</ID>
+			<Context>BACKGROUND</Context>
+			<Path>fs://game/goggles_civ_mycenae/icons/lsbg_mycenae_720</Path>
+			<IconSize>720</IconSize>
+		</Row>
+        <!-- Culture -->
+        <Row>
+            <ID>cult_mycenae_jec</ID>
+            <Path>fs://game/goggles_civ_mycenae/icons/cult_mycenae_jec.png</Path>
+        </Row> 
+        <!-- Building -->
+		<Row>
+			<ID>BUILDING_MAGARON_JEC</ID>
+			<Path>fs://game/goggles_civ_mycenae/icons/buildicon_megaron_jec.png</Path>
+		</Row>
+		<Row>
+			<ID>BUILDING_CYCLOPEAN_WALL_JEC</ID>
+			<Path>fs://game/goggles_civ_mycenae/icons/buildicon_cyclopean_wall_jec.png</Path>
+		</Row>  
+        <!-- wonder -->
+		<Row>
+			<ID>WONDER_LION_GATE_JEC</ID>
+			<Path>fs://game/goggles_civ_mycenae/icons/wondericon_lion_gate​.png</Path>
+		</Row>
+
+        <!-- UU AND UI -->
+
+    </IconDefinitions>
+</Database>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<AiComponents>
+	</AiComponents>
+	<AiDefinitions>
+	</AiDefinitions>
+	<OpTeamRequirements>
+	</OpTeamRequirements>
+	<PseudoYields>
+	</PseudoYields>
+	<AiListTypes>
+		<!-- Mycenae -->
+		<Row ListType="Mycenae Unit Biases"/>
+		<Row ListType="Mycenae Government Bias"/>
+		<Row ListType="Mycenae Constructibles Biases" />
+		<Row ListType="Mycenae Budget Biases" />
+		<Row ListType="Mycenae PseudoYield Biases" />
+		<Row ListType="Mycenae Tag Biases"/>
+	</AiListTypes>
+	<AiLists>
+		<!-- Mycenae -->
+		<Row ListType="Mycenae Unit Biases" LeaderType="TRAIT_Mycenae_JEC" System="UnitBiases"/>
+		<Row ListType="Mycenae Government Bias" LeaderType="TRAIT_Mycenae_JEC" System="GovernmentBiases"/>
+		<Row ListType="Mycenae Constructibles Biases" LeaderType="TRAIT_Mycenae_JEC" System="ConstructibleBiases" />	
+		<Row ListType="Mycenae Budget Biases" LeaderType="TRAIT_Mycenae_JEC" System="AiBudgetBiases"/>	
+		<Row ListType="Mycenae PseudoYield Biases" LeaderType="TRAIT_Mycenae_JEC" System="PseudoYieldBiases"/>	
+		<Row ListType="Mycenae Tag Biases" LeaderType="TRAIT_Mycenae_JEC" System="TagBiases"/>
+	</AiLists>
+	<AiFavoredItems>
+		<!-- Mycenae -->
+
+	</AiFavoredItems>
+	<!-- City Strategies -->
+	<Strategies>
+	</Strategies>
+	<StrategyConditions>
+	</StrategyConditions>
+	<Strategy_Priorities>
+	</Strategy_Priorities>
+	<AiListTypes>
+	</AiListTypes>
+	<AiLists>
+	</AiLists>
+	<AiFavoredItems>
+	</AiFavoredItems>
+</Database>

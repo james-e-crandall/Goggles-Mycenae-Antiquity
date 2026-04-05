@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_LOADING_CIV_INTRO_TEXT_MYCENAE">
+			<Text>Mycenae, famously known as the home of Agamemnon in Greek mythology and a powerful Bronze Age civilization, is depicted in literature as "rich in gold" (Homer) and a place of immense power and tragic fate. Quotes often focus on its martial, "warrior" nature, its imposing, "lion-gated" architecture, and its eventual downfall.</Text>
+		</Row>
+		<Row Tag="LOC_LOADING_INTRO_MYCENAE">
+			<Text>Tyro and Alkmene and the fair-crowned lady Mykene</Text>
+		</Row>
+		<Row Tag="LOC_LOADING_CIV_TIPS_TEXT_MYCENAE">
+			<Text>Mycenae does something unique.</Text>
+		</Row>
+	</EnglishText>
+</Database>

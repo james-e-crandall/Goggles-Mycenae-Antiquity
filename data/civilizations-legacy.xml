@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		<!-- Major Civs -->
+		<Row Type="TRAIT_MYCENAE_JEC" Kind="KIND_TRAIT"/>
+		<Row Type="CIVILIZATION_MYCENAE_JEC" Kind="KIND_CIVILIZATION"/>
+	</Types>
+	<LegacyCivilizations>
+		<!-- Full Civs -->
+		<Row CivilizationType="CIVILIZATION_MYCENAE_JEC" Name="LOC_CIVILIZATION_MYCENAE_JEC_NAME" FullName="LOC_CIVILIZATION_MYCENAE_JEC_FULLNAME" Adjective="LOC_CIVILIZATION_MYCENAE_JEC_ADJECTIVE" Age="AGE_ANTIQUITY"/>
+	</LegacyCivilizations>
+	<LegacyCivilizationTraits>
+		<Row CivilizationType="CIVILIZATION_MYCENAE_JEC" TraitType="TRAIT_MYCENAE_JEC"/>
+	</LegacyCivilizationTraits>
+	<Traits>
+		<Row TraitType="TRAIT_MYCENAE_JEC" InternalOnly="true"/>
+	</Traits>
+	<LegacyLeaderCivPriorities>
+		<Row Leader="LEADER_ASHOKA" CivilizationType="CIVILIZATION_MYCENAE_JEC"/>
+		<Row Leader="LEADER_ASHOKA_ALT" CivilizationType="CIVILIZATION_MYCENAE_JEC"/>
+		<Row Leader="LEADER_TRUNG_TRAC" CivilizationType="CIVILIZATION_MYCENAE_JEC"/>
+	</LegacyLeaderCivPriorities>
+</Database>
